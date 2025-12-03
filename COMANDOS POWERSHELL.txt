@@ -1,0 +1,42 @@
+- Surname = "Andrade"
+
+- DisplayName = "Lucas Renato de Andrade"
+
+- Description = ""
+
+- Office = ""
+
+- SamAccountName = "5821047"
+
+- PATH = "OU=TECH,OU=Staff,OU=INFRA,OU=SUPPORT,OU=OPS,OU=ACME,OU=Corporate,DC=example,DC=local"
+
+- Company = ""
+
+- Department = ""
+
+- Title = ""
+
+- City = ""
+
+- State = ""
+
+- AccountPassword = "PasswordFake" | ConvertTo-SecureString -AsPlainText -Force
+
+- }
+
+- New-ADUser @Attributes
+
+-
+
+----
+
+- CN=Lucas Renato de Andrade,OU=Staff,OU=INFRA,OU=SUPPORT,OU=OPS,OU=ACME,OU=Corporate,DC=example,DC=banese
+
+- banese.com.br/Corporate/ACME/OPS/SUPPORT/INFRA/Staff/Lucas Renato de Andrade
+
+- CN=Lucas Renato de Andrade,OU=Staff,OU=INFRA,OU=SUPPORT,OU=OPS,OU=ACME,OU=Corporate,DC=example,DC=viralatacaramelopequeno
+- viralatacaramelopequeno.com.br/Corporate/ACME/OPS/SUPPORT/INFRA/Staff/Lucas Renato de Andrade
+
+--------------------------------------------------
+
+- # INSERIR O E-MAIL
